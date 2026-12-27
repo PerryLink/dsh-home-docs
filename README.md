@@ -1,5 +1,9 @@
 # dsh-home-docs
 
+[![npm version](https://img.shields.io/npm/v/dsh-home-docs?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-home-docs)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-home-docs?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-home-docs?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的离线家庭证件、保单、质保、车检与租房合同档案库插件：内置 5 套高频家庭预设、多成员视图、号段自动脱敏、SHA-256 附件去重归档与 90/30/7 天分级到期 `.ics` 日历提醒，零 Docker 开箱即用。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-home-docs'
 > 帮我把爸爸的百万医疗险和家用车年检记录录进家庭档案库，检查未来 90 天内哪些证件或保单快到期了，并导出一个可导入手机日历的 `.ics` 提醒文件。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-home-docs`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -75,7 +84,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-home-docs'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
