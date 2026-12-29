@@ -1,6 +1,6 @@
 {
   "name": "dsh-home-docs",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local-first family document, policy, warranty, and expiry vault for DSH",
   "license": "Apache-2.0",
   "author": "PerryLink",
@@ -76,5 +76,13 @@
     "@deepseek-ai/dsh-tools": "0.4.0-alpha.1",
     "@types/node": "^24.0.0",
     "typescript": "^5.8.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-home-docs.git"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-home-docs#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-home-docs/issues"
   }
 }
