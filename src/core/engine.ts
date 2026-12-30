@@ -110,9 +110,9 @@ export interface ReminderItem {
 
 function atomicWriteJson(filePath: string, data: unknown): void {
   const abs = resolve(filePath);
-  mkdirSync(dirname(abs), { recursive: true });
+  mkdirSync(dirname(abs), { recursive: true, mode: 0o700 });
   const tmpPath = `${abs}.${process.pid}.${Date.now()}.tmp`;
-  writeFileSync(tmpPath, JSON.stringify(data, null, 2) + '\n', 'utf8');
+  writeFileSync(tmpPath, JSON.stringify(data, null, 2) + '\n', { encoding: 'utf8', mode: 0o600 });
   renameSync(tmpPath, abs);
 }
 
@@ -395,7 +395,7 @@ export function syncExpiryReminders(
     }
     lines.push('END:VCALENDAR', '');
     const tmp = `${abs}.${process.pid}.${Date.now()}.tmp`;
-    writeFileSync(tmp, lines.join('\r\n'), 'utf8');
+    writeFileSync(tmp, lines.join('\r\n'), { encoding: 'utf8', mode: 0o600 });
     renameSync(tmp, abs);
     icsPath = abs;
   } else {

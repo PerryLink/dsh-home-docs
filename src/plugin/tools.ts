@@ -70,6 +70,7 @@ export function createHomeDocsTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const { vaultPath, ...options } = args
       return boundedJson(checkExpiringDocs(vaultPath, { ...options, withinDays: options.withinDays ?? 90 }))
@@ -87,6 +88,7 @@ export function createHomeDocsTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(parsePolicyText(args.rawText))
     },
@@ -107,6 +109,7 @@ export function createHomeDocsTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const { vaultPath, ...options } = args
       return boundedJson(searchHomeDocs(vaultPath, { ...options, limit: options.limit ?? 30 }))
@@ -127,6 +130,7 @@ export function createHomeDocsTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: (args) => !args.outputIcsPath,
     async execute(args) {
       const { vaultPath, ...options } = args
       return boundedJson(syncExpiryReminders(vaultPath, options))

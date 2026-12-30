@@ -9,7 +9,7 @@
 **面向 DeepSeek Harness 的离线家庭证件、保单、质保、车检与租房合同档案库插件：内置 5 套高频家庭预设、多成员视图、号段自动脱敏、SHA-256 附件去重归档与 90/30/7 天分级到期 `.ics` 日历提醒，零 Docker 开箱即用。**
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · Zero native deps
+DSH `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · Apache-2.0 · Zero native deps
 <!-- /automd:compat -->
 
 > **双轴隐私边界**：轴1 执行隔离：`Plugin Local-Only`（全部家庭证件、保单与合同台账严格保存在本机离线库，零 Docker、零云端上传）；轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（入库时即对敏感证件号/保单号自动掩码脱敏，仅返回脱敏摘要至宿主 LLM 上下文）。
@@ -82,8 +82,8 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-home-docs'
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25 || >=26.13.1`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式）
+- **Node.js**：`^24.22.3 || >=26.13.1`
 - **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
