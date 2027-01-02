@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Family Documents & Expiry Vault",
+    "description": "Local-first family document, insurance policy, warranty, vehicle inspection, and lease vault for DeepSeek Harness with auto-masking, SHA-256 dedup, and 90/30/7-day .ics expiry reminders.",
+    "detail": "docs/MARKET-en.md"
+  }
+}

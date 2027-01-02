@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "家庭证件与保单档案库",
+    "description": "面向 DeepSeek Harness 的离线家庭证件、保单、质保、车检与租房合同档案库：号段自动脱敏、SHA-256 附件去重与 90/30/7 天分级到期 .ics 日历提醒。",
+    "detail": "docs/MARKET-zh.md"
+  }
+}
